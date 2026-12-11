@@ -1,6 +1,118 @@
 {
-  "updated_at": "2026-12-10T04:16:06.993737+00:00",
+  "updated_at": "2026-12-11T06:39:14.731763+00:00",
   "government": [
+    {
+      "title": "Online Scam Crackdown Faces Test of Corruption and Public Trust - Kiripost",
+      "short_title": "Online Scam Crackdown Faces Test of Corruption and Public Trust - Kiripost",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOME1qaGRJM3lrUWVlbmQ5MzFUd2xRYnFrcGl6Q2Z5dVZGbmdBNFdjRFMzZVdOOWM1ZVp2MWVjQ25hRmlpTzFnVVpINkVXdlYtZGRNZ2Z4WUtLZ0VsTkxsV1M5RG11NDJFRUwxLTZ2NUVKOXROUVhmbTloeEx1YjVVNlhUN3ZXbHF4cXppTEJjVzRCVmNrZy1j?oc=5",
+      "source": "Kiripost",
+      "published_at": "2026-12-11T02:06:24+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Gov. Newsom's former chief of staff Dana Williamson sentenced in corruption case - ABC7 Bay Area",
+      "short_title": "Gov. Newsom's former chief of staff Dana Williamson sentenced in corruption case - ABC7 Bay Ar\u2026",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDdvUGZhYnlKZlFHUTd2WXpxOFc5cnY0MHlOWnpnWmNlRkxLWUN3enhub2NCdlNqNVRYVFRzMHM0c1NDaDZLWXFUOE5TQ29ZU2dVTk0tRWNCaTVMMmo4VmxKbzc1cXlrZXFaRk9ld2xuSkozR1ZMOEp1eGRYdlFLME9XNFBxa0JoMEtTQVJyMG1Hcld4VlozMG5OR28tTjRia3VFcjJENU4zazJr0gGyAUFVX3lxTE9ndXVMUHZHSlEwOXUwVEwyTlpmdUpyLUhHM2JoU2dhWnFQcm9RLWR5M083QUFJVmZKRGQweFZacUxiVzI1RjluaTlzOEpsN0FYX0VLemhoMjN5S0NDYUs5TG1FVDhYMThCd3c2M2ZpcGxCUk5JLWtRbDNVRTJvNlFYV3h1c3Nmbl8yVXhIbWJ3aHBFeC1QRnRFSmtKZjVqYzhDNkotdG13ZTN3OHJ6enpVaFE?oc=5",
+      "source": "ABC7 Bay Area",
+      "published_at": "2026-12-11T01:51:13+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Former Newsom aide to be sentenced in federal corruption case - FOX40",
+      "short_title": "Former Newsom aide to be sentenced in federal corruption case - FOX40",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkcwX1ZZNzBfRzZuQ20zUk1nTzdBcl9iQmdzT3ZKUDZrSGM5YTc1VnN2elN4M3JfR3pKbHoxR25ZbldCTXFERUFKUzJyT1U1NFlaNGdZN0VTWTQ4TkN3YmFzMkdLM2hQYm9ISGtPTlFnd2xRMFNBQWdKN04xNFNKRHdlb0F5VG1CWVRiN3ZaUklFS1lsTzljSU1SWQ?oc=5",
+      "source": "FOX40",
+      "published_at": "2026-12-11T01:09:03+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Trinidad and Tobago police target ex-prime minister Rowley in corruption investigation - Miami Herald",
+      "short_title": "Trinidad and Tobago police target ex-prime minister Rowley in corruption investigation - Miami\u2026",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUprRHRiWWVsRzJWdUhwd3lZdTBWdkZnLXdpb3R0MzJUQmxtTjNPVGl4S1hfRDFyd05JVXJVUHd0Q09IOVRrZVRsNTZlUDg4bFVMWUFReGtDWWdNZzNmeV8xTnhJdm5uQ0Q2Z1JuTGpUdUdodXUxcTlla3lSTlVYMGhCQVh2YUdITGfSAYoBQVVfeXFMT2J0VDVDSHdzM3NHTFF3T1FFWmRKV0Ixc1otY2QxUHhnSnRLOFA3VzBHbFZSRFhqUFZwYUZkR291ZGc4NEJMVl9jak9ZQWVodEwzQVdWYmpzemZZUWwwTDVDZ0hZX1hFMGVaeVlMYS1sbG1zeDNISWhzMFl4OGlVX09YcWVHcHg3S1VR?oc=5",
+      "source": "Miami Herald",
+      "published_at": "2026-12-10T22:40:32+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Ethics Commissioner opens 7th investigation into Pierre Fitzgibbon - CityNews Montreal",
+      "short_title": "Ethics Commissioner opens 7th investigation into Pierre Fitzgibbon - CityNews Montreal",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRnpKTHg4WWo5U3hXMVRDdVJmd204cjhuc0pPSEh4M3d6MFhMeFJQUXZnM0h4N1ZpT3RYTEJhTXM1SE1EbXBFMGF5WHlheHlDQkkzLUNxVHg0dUU3MWxDZmR4elRROFFJOUw1aFBvanNMMDg5eUZwd3lZdmMxMWJ0b2lZZjA?oc=5",
+      "source": "CityNews Montreal",
+      "published_at": "2026-12-10T21:32:49+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Former Newsom, Brown senior aide sentenced to two years for corruption charges - Politico",
+      "short_title": "Former Newsom, Brown senior aide sentenced to two years for corruption charges - Politico",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTnhEMDJ1SXlxQkJraXVsYURONExjYlFBNHIzYk0tSUtLdnJNQ3RFaUthZ3dIWUFZRHlJSGxpS3FsbUpiTlFqTXgwV1R2SU1pSTlzMExTYUZfTmFqSzFTYW14M20tQ29TTFA0ZURRRWZ6RkpNandmRGt3OFNzQzB6eVgwWFlfckhESEg5MG9BazFuNndMMklRcEdISGhwd0FrUGhVblhhQzk?oc=5",
+      "source": "Politico",
+      "published_at": "2026-12-10T19:56:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Gavin Newsom\u2019s disgraced right-hand woman learns fate for $225K corruption scam from Xavier Becerra campaign fund - New York Post",
+      "short_title": "Gavin Newsom\u2019s disgraced right-hand woman learns fate for $225K corruption scam from Xavier Be\u2026",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbTlEZnJMSHZCaWdmUXpjY0ZibUl3MDlTakZYV2lDWWEyUkRXR2hVSERZWXBBakNyd2s4RkNsZkphcFhQbG44TEJIX0t4R0NBTUdWd1R5VnBJeG8tVHp0Vm12VlZ1Z2JiODdfNk5MRzg0SHNISElLMnFjS2NvdzdMYy10VzNMOUJUcThHZnlYNmd1Z1M1cWZxMUUzVU5acS1KNmVYMC1wMkowWTZLeXJoSkZ1RFE2cXd0MlROTEJVcms?oc=5",
+      "source": "New York Post",
+      "published_at": "2026-12-10T19:05:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "The Network: A four-part series about the people, the money, and the businesses behind the Sheng Thao federal corruption trial - The Voice of San Francisco",
+      "short_title": "The Network: A four-part series about the people, the money, and the businesses behind the She\u2026",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbzI4Vlp6V2R0UWFCSVl2ZFFPbjVlRkdwb2hWMzRrU3IzZk5CLWRwUENub0Qwd0gwaEJybEluQ3pRZFdrZlNkOW5DT0tRcVV5RXBnNlFNd0JqZXc3OXZMdnplTU5ueFp0SDlHbm1McnpWNUk5WGc1XzBuQUV4bzIzUkpnXy1Za0lOVTlsMjdiVWhHUjVOYW54cnlmV1RORGJWTFlEcTRCUl91ZDNQeWhaSDJmY2VkMnpGaW9RTFZwVFl4Z1ZRcUk4WktvVWNvd3Jmd1NObWlfVVRSRUJWRC1UWV9mQQ?oc=5",
+      "source": "The Voice of San Francisco",
+      "published_at": "2026-12-10T18:35:15+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Gavin Newsom\u2019s disgraced ex-chief of staff spotted ahead of corruption sentencing - New York Post",
+      "short_title": "Gavin Newsom\u2019s disgraced ex-chief of staff spotted ahead of corruption sentencing - New York P\u2026",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEl1RkpUckVUSU5lY1k5cllWNmtIWEpFRVRtcHdLdnJma3MwclgweDg1bk4tbE5JLWdoOEVOVW1EQnlvOGI2blkybjlkZlpGTENtT1FBSkxpMV9INTN3TGR0SWdvZVA2c1dJQ1p2UXhST2FXQTNGd0hCNU5DZHJfb2hubXhiblFlWTRtMHdRdENDMXQ1QVFwYXVibENWbWdySkZwVFRqSTBmZ2pqMDgyUHJZenoyU1BpQ2Q0?oc=5",
+      "source": "New York Post",
+      "published_at": "2026-12-10T17:33:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "AG Sunday\u2019s Public Corruption Section, Pa. State Police Charge Donora Borough Council President with Secretly Recording Phone Conversations - EIN News",
+      "short_title": "AG Sunday\u2019s Public Corruption Section, Pa. State Police Charge Donora Borough Council Presiden\u2026",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRktaX3EzUW5OanJxNEhBVjN5NDk3dzIzbWI5SnQ1TlRlMVplcFFoWlR1SHo1a3lMaGxidlQweVNxQldVd284eU9rQnlMRXdPVmVHc0JoQ1BiNldTeVliN0NxNWJNMlRyZTkzdE5VdC13cTUzazE1Q0V4U1R5bE8yS3p1V1JnRmtERXVIdEpfM0xwRHA0SHZJcHRMSlB2RkxDdkw4VmdZUnVSeElVeEg3b1hGSG85R1l5QUlsUVNFbDQ1NTlGY09zM2Q5eVFMLWlXdTJKUVk3a2dqMmFnbFh6YnpBOWd5b1JPbHBMQTNielNkdEloOHVOQW9JYlFwOEQ5bzl1NElGS3NKVVU?oc=5",
+      "source": "EIN News",
+      "published_at": "2026-12-10T15:11:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "PTV. . #PTVNewsTonight | AMLC set to launch public referral system where public can report corruption in gov\u2019t - Facebook",
+      "short_title": "PTV. . #PTVNewsTonight | AMLC set to launch public referral system where public can report cor\u2026",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanZBODFVRHRDekF2a25oNEt0XzV6Z1BKeHUwZFQ1UlRJa3AxdzNTcnRFM1lXNFBMUXZJMFVfRXowTVBCQXFyVlJ6U0xyVVFBemUzT3VwbktOSXJJSEN2SEVNTlJLbWpGQkVORmd6S1RtUGk1ZkRFVHZvVmdqTVpkMExWY1hOWGZDZHhBejJPcUlXdkwxSEtPcVZGQ3l6X1FHTzhBUWtEc2VOOXRuczAyMWlFeWpPTVU3QUhjUnB3anJVRjY5V1Rxa0cyYTFhOElVb2c?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-10T14:55:09+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Uzbekistan's Public Procurement Agency and Chamber of Accounts Build Anti-Corruption and Audit Capacity with Team Europe Support - EEAS",
+      "short_title": "Uzbekistan's Public Procurement Agency and Chamber of Accounts Build Anti-Corruption and Audit\u2026",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQzMzT1JfUl9qbUM0ZnpaZk0yd1g5VXU1aEpaZS1ZTTM1RjJlczhaWnUzNVNIdjJHcmlIN1NyRHNrNlI5WG9DaHB4aEZIQUwyaWh0RkNpVDFkM1YwLUtnbzVQR2ZsOFlpRVRyNGNtQTNzelBDbktmRnlpbzlYZFowT01QZkZJa3pZSkh5UDBvdHdXaFFsMi1fdjJDWGVNWlJyaWdmNnN4d282QldzZU5vZUFPZHEzcVRUUUpEMkduM05mbE1SVmNZQkJlc1V4WDdpZmJITVNLYUVlY014TkMwSWFGdG9oY00?oc=5",
+      "source": "EEAS",
+      "published_at": "2026-12-10T10:45:28+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Follow the graft case: CJ Zalameda wants public tracking portal - Politiko.com.ph",
+      "short_title": "Follow the graft case: CJ Zalameda wants public tracking portal - Politiko.com.ph",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVB4ejVyNjhNczVXWmVrcjVOQkFqaGRtWHBqX3JMUy1HdEpJUzFmRTdwbHl4eXZVekhZZkRud0FCUTl2X084NlFnXy1WSXZRUml1aFZSWGNUN3dKQllITlYxVElGVE4zdjh1eHlGY2pFTUpZaFUtZmV6NjZxTlhkRFp2RE1RS0dISnJOaG1teGk?oc=5",
+      "source": "Politiko.com.ph",
+      "published_at": "2026-12-10T10:17:18+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "AMLC Executive Director Ronel Buenaventura made the announcement during the National Anti-Corruption Summit on International Anti-Corruption Day. | via ANC 24/7\n\nLink to the full story in the comments section. - Facebook",
+      "short_title": "AMLC Executive Director Ronel Buenaventura made the announcement during the National Anti-Corr\u2026",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONVY4SjAxdk4xU1Zrc2tHOTV0M1pEajYzRzJqRy1LNzRCRVl3dFh5dXF4ckQ2UzZoOXRJT1JEU2RmX0tneFRsWngyd3pRUHY5Ym1ZWTlzZjhUR0NNTl83bVo2R1ZEYnRRTGhldUFmdC10WEJVVWtJakxya05NNHplRmZTcjB5U0g5U2l2eWxWb0VPTVh4THRqd1VPeWpTbGx0bTNZQ2gzTEtleEhpc1p2NGFKeHdhVGxGeUtsa2RiMVJrLUQxOUtfMGtQUzFIRHFxYzFkWFl3WQ?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-10T06:33:03+00:00",
+      "sentiment": "negative"
+    },
     {
       "title": "ICAC chief warns parties against public corruption claims before NSW election - The Greek Herald",
       "short_title": "ICAC chief warns parties against public corruption claims before NSW election - The Greek Hera\u2026",
@@ -18,19 +130,11 @@
       "sentiment": "negative"
     },
     {
-      "title": "\u200bFour Government Employees Arrested in Odisha Over \u20b92.82 Crore Fund Embezzlement - The 420.in",
-      "short_title": "\u200bFour Government Employees Arrested in Odisha Over \u20b92.82 Crore Fund Embezzlement - The 420.in",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeVZ3MzhDNUVsN005dURrRnVtS1pXbzVBdU1kYzhJWkZhUWxBdjhsbVRfRGozQVJoVE1Ob2NTYnJmb1dfMU0xNXdpcjFwbzhndUhaQU5kNkJkZkVaVk5xWnUyLXQ1d0NOeTdoOG9HQ1FwX1EzcXNKeElrSWFXXzcxLWdVVWF2S0pkUk8zaS1Xb19IRGJiLUF6emNLeHlCNndiVW5wUUplc2VJQQ?oc=5",
-      "source": "The 420.in",
-      "published_at": "2026-12-10T01:46:03+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "People who depend on public services bear the brunt of corruption \u2013 PM Phillips - News Room Guyana",
-      "short_title": "People who depend on public services bear the brunt of corruption \u2013 PM Phillips - News Room Gu\u2026",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHNPZFFCYkljcjhlakZIN0o1WTFFRlJ4VFBvSDNjbUZnTTg0US1Td2hLSGFVVl9WSTN6b3VLbVdWbEZkeTh4MFZTQkhEUG9vM0pRVWhXT21GLWI3ZU1BOXZyYVlHSHZxZGZmTVNlWS1VTXRYTjcwcXVLU1pjdjd4dXVCQlJ6MmdXVllZR2s4ZmFpQzgxaE1zd3RiZGNtWnlOd3NDM29yWjA0dFVzQ2c?oc=5",
-      "source": "News Room Guyana",
-      "published_at": "2026-12-09T20:55:45+00:00",
+      "title": "Exclusive: Bay Area\u2019s \u2018high priest of pavement\u2019 among 3 arrested in MTC corruption investigation - San Francisco Chronicle",
+      "short_title": "Exclusive: Bay Area\u2019s \u2018high priest of pavement\u2019 among 3 arrested in MTC corruption investigati\u2026",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObU9INWt4emFadHRSdTVYYWxKT21oamlfR0VVNHJtbE5kOEU0OWRoOERqbU15WXdYRGJqdGkyeDc0OVBDOW5TcllTMi03MHBERlF6bkliVXVBcW52dmxYdkJpOWl5ZzQ5NXluYVNjaDkxWUZ2NmhXRktOMlBQRnA5d1p3b1FoR2tOc2hr?oc=5",
+      "source": "San Francisco Chronicle",
+      "published_at": "2026-12-09T23:14:06+00:00",
       "sentiment": "negative"
     },
     {
@@ -42,11 +146,19 @@
       "sentiment": "negative"
     },
     {
+      "title": "Prime Minister Declares \"All-Out War\" on Corruption and Urges Public to Report Its Hiding Places - Sudan Horizon",
+      "short_title": "Prime Minister Declares \"All-Out War\" on Corruption and Urges Public to Report Its Hiding Plac\u2026",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWEN6TFR3RXpPT2dISXVSc3Y3T0Y0V19XUmRVaEtEdURGUjBIOGd0d2s0RU9iQ2JKa0NFYXE5elVnWEt5OENCRlhyNTV6djFMVHg2Y19qYnZBZlpfRWppcHI1cHFCLWFIV3lCcFRsZklySW0tYTRDNFIzU2dkQkU3bHlXdTFZX0xZdlBxdnRFMEpjUzdIT2UxbDdvZW52dkl2YW9KX2tiS1BNbkE3dzUyckhsT2ZwVTF6NVJucg?oc=5",
+      "source": "Sudan Horizon",
+      "published_at": "2026-12-09T17:18:41+00:00",
+      "sentiment": "negative"
+    },
+    {
       "title": "Cambodia urges greater public role in fighting graft - Khmer Times",
       "short_title": "Cambodia urges greater public role in fighting graft - Khmer Times",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1VWNHVETmlrR1UycF9XOWtpRFhSVU5RaGR4WXJidHlfQUNGNnB0MWE1b3R0VElfUGZoMFRLc3k4cjg1Y2MyZEhVMEtaWFNZcHZVMEY0RV9zNndlVVBLb0x4VFJDRlJXei1WcVBjMjcxZW5JVGJNTndQUmYzeXRmWUFLQURXSGFSSTVNeU5tcG9NMUdrU3lF?oc=5",
       "source": "Khmer Times",
-      "published_at": "2026-12-09T17:37:07+00:00",
+      "published_at": "2026-12-09T17:04:07+00:00",
       "sentiment": "negative"
     },
     {
@@ -63,14 +175,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUVVdm80Mmk1WkVDelN2c3I4S1dTZjhSVldibzRFWXd4Sk4zNVh4NUZHMUpWajhUTkJoZGVSVGEyVm5lUkxsR2wtejBObWkzSUdlN2FIcFJFcU52U1AydmlrSzF1QTBGeEZPUzlsbUZwVi10enZCamZQUExxbWxUMGxnbmtsbEdXX2V2OWtiZzkzVGY5bFdXaDcxQnRBR2k4S2U4d1MwTWc0dFljSGdJUWV5OU5aWWJ4a3I3VHZUWQ?oc=5",
       "source": "Shaw Local",
       "published_at": "2026-12-09T16:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "GII Urges Public Officials to Embrace Accountability as Ghana Launches New Anti-Corruption Plan - Modern Ghana",
-      "short_title": "GII Urges Public Officials to Embrace Accountability as Ghana Launches New Anti-Corruption Pla\u2026",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaWJfcFJaYWMwY2p6aEN6UDBiT0VLV0d4Nkp0ZWQtY2EwRWZBb0RDXzl5THVsYjZJSmtoVWU0cy1kRmZDZ19FdWExbW9FUTFlLUljSFVLVzRENUYzRW9vdDJkZW9VSFBmbXpxTVRnOHBmNjhpaFJYSVFmeURSVVFTd014dkl0SWd3c1JMMmtJTHpJUDByNnZjSXh3MzbSAZsBQVVfeXFMUGZUbDFZTkdsemJCVDRMN1JEdDJlQmkwS3lPNnJTWE1DUkw1YUpfUDYySlhMV00zSFMyOXd4NGdtcGhid3Bfa0tKeHpYaUlCMnA1TElzTHNHSG9MLVA1WEJ2TU9hM0QwXzZ3cWpVNzlEb3RfU05ORTF1VXdtR2gyajhwQTJPRXNFbDhOVlJRYVJNYUQyR2tjT2szbXc?oc=5",
-      "source": "Modern Ghana",
-      "published_at": "2026-12-09T15:48:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -98,35 +202,11 @@
       "sentiment": "negative"
     },
     {
-      "title": "Former Nanjing official executed in rare death penalty case over US$330m bribery - South China Morning Post",
-      "short_title": "Former Nanjing official executed in rare death penalty case over US$330m bribery - South China\u2026",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOEttSEluRmt1a0VJVkhld0o0ZE9vRXNZZDdheldibThWN3pUOTROUk9lVkJIenZtME1va0txbERZbUQ5ZEN5Q21NS1VlRzFXUDZubTlvTmtlM2sxUGl5bkNGbjl5TG5jMDRpTDIyS085eGEwdGhyanI5OWpUb21hVnpCMzJ6MVJ3RU5ZeHY4OGNWeEowaFB4WjcwVmY1TEJRSmNVZEpOb05BTWxIV0dMUFZmc05QYzlDdVNxWnRHOXlvaXo5akdaM3RiVGt0WU1oMXBUNjZB0gHWAUFVX3lxTE5lTXpkVEZNQmJtUTg2Y3o5bFN2MXlyM3ZtekhtX3RqNnNiTjY3R2tlTVBIOW5KVUo1ajVaWW5NYjJ6WDZOQm02QlJLTkNSQTg4Y3BYeFRlRkh2Z2dwek5WdXEyMUVOcjh4VDI3VWkzSHhKMFBicndaZHRLTkdadUdGXzZjdURXWUVvOEwwOWRDVVlfTUdoWEdBQnYzekFkSGh4WG15TDlsSVFhY3dVU3U1WkViTDh5WjhtQmZ4WU9xbVR2Uk5fYWg1eS1Wd0ZwTEFPR0E0d0E?oc=5",
-      "source": "South China Morning Post",
-      "published_at": "2026-12-09T13:01:39+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Kiran Singh charged with corruption - Trinidad Express Newspapers",
-      "short_title": "Kiran Singh charged with corruption - Trinidad Express Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaS0zWnZQb011SHpSa3Z6aDI1VVRXWUZqOGVKR3A3Q2V1aWJRbnNYR3JtejNXRmVmMElyUEdtbjN2TGU3aTBGNFRDV1ZLR1U0N2RGQ09kQ2lrVmo5WnBaa3A1MUNHdEx1MDJVNFVZSHkxNS1zaGZuTlhIUU0yV0c1Ym1KaHBtMG9IcWVxZE1vRUhqb0J1OEpyOUtpYk1pbWhyVUx1YVUzSHF1SmJ1RUpzcFdDZE4zNXZQOUJQQzZFNG7SAcYBQVVfeXFMUF9RVzhyc0dtZHJzdmVTM19BZmE3NFk2TklIYjJZdHpRSlY2b3E4ZU1LdHBMWTVVcXhoQnBJa0hOcDdLNmE1cTQwOC1WRXBJS2NxeU1kTGJYYTBiaW1mdm5NcmFwY2lZdkRkMXNsS3RWWEJrSGNLUGFPSVJsX09MSmJ0ZHZrQmNnc0VOMEFKM0stZnhZTnY2X2t2ZWFMNVRVNDJOY09BNmUyYzhvbTRFcnhscGp3Rk9vdHoxeHAwN2xKbEVxU2NR?oc=5",
-      "source": "Trinidad Express Newspapers",
-      "published_at": "2026-12-09T12:26:00+00:00",
-      "sentiment": "negative"
-    },
-    {
       "title": "Huntington Park residents sound off after \"Operation Dirty Pond\" corruption probe - CBS News",
       "short_title": "Huntington Park residents sound off after \"Operation Dirty Pond\" corruption probe - CBS News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjFvN2o4d19kYUtLMmYxV2ttVThJdUJVVVctWjFTdDJfRlVlS0JLX3BPMzdvOEhqa1pJc0U5MDJaZ1h5VUNNN2ZsNjU3VHYzbUh5akFkTUpGczBmeTJkQmZJMGgtQVRaTG1vdGdEWmlxbjh0MmxKbWhLLU5lRUtRRWt1bno4YV9zVzBwTy1VYXVHcHpadF9reHdrT0JqUVpXTEU2bTllMnVFbDVieDdR?oc=5",
       "source": "CBS News",
       "published_at": "2026-12-09T06:21:46+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Corruption Challenges Put Public Service Reform in Focus - Cambodianess",
-      "short_title": "Corruption Challenges Put Public Service Reform in Focus - Cambodianess",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2ZGellQTHhvZVFQS3lMWWRHOV8xaW02NEQxZHAxZGFRekZyYkxOcHdlS2l6TTduLXFPQk8tQkRkekRnSDc5cFpFRlV5NWpZcGF6ZjZUM082ZWVVQ1ZsVktkbzZTN3pHcFF4SG54cU1oWEFBOVhJTGo0Vzh4Z2ltZmZQU0tNSUxyLTlMQURmUHF3c2s?oc=5",
-      "source": "Cambodianess",
-      "published_at": "2026-12-09T03:32:23+00:00",
       "sentiment": "negative"
     },
     {
@@ -138,11 +218,19 @@
       "sentiment": "negative"
     },
     {
-      "title": "Former Prichard officer set to plead guilty in federal corruption case - WKRG",
-      "short_title": "Former Prichard officer set to plead guilty in federal corruption case - WKRG",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUldMeGJJVFlDbG9uOTJ1c1NXMkRWSXN4T3B2V3owU0NtSmhTZF94dlJmWjlmWGZ5c204S0VoZk9yX2t6NnNIcTNaZDFvVEhtV1RpZ2xjdHEtWS10RTh1Sm1ORlBiZ0xYcHNiZE5ZWGtBTmFZMTBwbDhkV3NteHFVUDhhdTN5R0t3bTd5UUxzR2xuVDdmV2loTDdNX1BvVF9EUEx4b2NSamNkQdIBrwFBVV95cUxQQkF0Zks3SDQ2b0FEamk4NnZhU1RMUVhSX1dTbWFxbEcyT056WmVvbVNQczBDWWsxdmx2ZTdmTVVoMVF0dERLX0djZHRWc0lfV1RjUlhqMXpNLWQ4T1RFMEY2N05zVjJnMWZWSGowdEh2ZWhCNHp6cWRHbm9wMGxUYUE1NVJnMHg3XzFRbWVkdjJ6Zlg0OUNlVGRXR0dUSUN4R01SazVmUHI4dWM2Z2tV?oc=5",
-      "source": "WKRG",
+      "title": "Former Prichard officer set to plead guilty in federal corruption case - Yahoo",
+      "short_title": "Former Prichard officer set to plead guilty in federal corruption case - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWlpHWEttUUNzWWYwTGpEUms3MU9JejRKOFZibW14azYxZnVuMnlyN3c5SmVnTS1LSUZ1OUx2Y2NxREpSdGRTaG9xMHlYUTZmak1ndktVTGRxRTN0cVdqWTEyVHhaMnEyQUtkNzA2VXNlUldmQU9nVWJ1S01wdjNEb0xvaGdwLTZrQkVrM3FPMXE?oc=5",
+      "source": "Yahoo",
       "published_at": "2026-12-08T22:06:23+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Supreme Court declines to review case of disgraced Illinois political leader convicted of corruption - The Journal Gazette",
+      "short_title": "Supreme Court declines to review case of disgraced Illinois political leader convicted of corr\u2026",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQOGFpWlN5aFBQbkFGZ2kzM1N6SUtEdThGa0s5LXc5cDFmcWpMNkFFREJlVFd0M21iWXhuYzR0T2UtMFFXYmgxNHZXUGVWUEpFTDZOS1FJeHRxejR4aXlIbUF6S0ZXY0ZkM3NkbFdmZElyTUJMT2ZWX0ZZR3AxSVNSOXg3VFV3QmpHYVJ1dEJiTUxKMlFVdG1vLUg1a1NTTmswTG9UVnlENGZ3Wkc3dUFTVUExeVF1Wk5MZEFORUF5R2E0eTNBWkJFaWliYkotb0daaWNtZHA3ZnlTQW9WWU1OLU01T1ZFeGJmR3dzbTQwN3Y2Y2VETXVGbXo3eHFaQ2l6encxUVh4U1VjdnhFY1hoOGpreTh5T2FPVTlEaExETjM?oc=5",
+      "source": "The Journal Gazette",
+      "published_at": "2026-12-08T00:30:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -162,11 +250,11 @@
       "sentiment": "negative"
     },
     {
-      "title": "Supreme Court declines to review case of disgraced Illinois political leader convicted of corruption - WTOP News",
+      "title": "Supreme Court declines to review case of disgraced Illinois political leader convicted of corruption - News4JAX",
       "short_title": "Supreme Court declines to review case of disgraced Illinois political leader convicted of corr\u2026",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPczE3LThmU0xVRFk1clBKZVh6cjBLZnpZemwwVndub0VJRzllS3dDcEVvcl9aRXhob3NZVlE0M2FjOWtBdWRmRFJveFZrWE91MFpZOC1nX3lHWllmYTdSY3RtUEs2TWF2UzlBOEY0aFlVT05TXzl5dTJlZU9HN0dHc0JVQWNvcERQalo2Zm10YzRxLW1MdlpKYllRNHdHY25tY2I0dF9YYnBlUkkzUExKM3RGRXRYNEphMlh5bDBsU2RDeXNPWXloR3lBMk55VEVq?oc=5",
-      "source": "WTOP News",
-      "published_at": "2026-12-07T18:30:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQXzJRdkszcThDZHFra21pNmQ0UXVQZENuNHdTNGJLdDM2OGV0bWNHVEp3VUJfTDhsSlJvLUlXcFA3QVJZWHhDOFVCTmZLWXZLLW9WTHVYM0pvNHg2Qy1idDE0aVJBMEQ1Qk00cDRlaV9ZNy1ENTFmeTY0QnAtQnNQWFpMQXhUMFhtM05iVkc0SHE5cFg1SU9Lck5Jb1ZFTEptd3FlMHE1YW84dm1adGo4MmJBbl9DRkticFJTTjFEQk0tanNhSlc2dDYzNklwOXdlZFdjcmsxRl83aTlaUXdNMVp1bVJvZw?oc=5",
+      "source": "News4JAX",
+      "published_at": "2026-12-07T17:26:57+00:00",
       "sentiment": "negative"
     },
     {
@@ -194,14 +282,6 @@
       "sentiment": "negative"
     },
     {
-      "title": "Supreme Court turns away appeal from ex-Illinois House Speaker Michael Madigan over corruption conviction - The Hill",
-      "short_title": "Supreme Court turns away appeal from ex-Illinois House Speaker Michael Madigan over corruption\u2026",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmx2MURMS3pXNUZoX0JHVXVid0RWZEtoWXFKVkwtdjExZXQ0emR3eThYbnk4UHFvc2t6bWZxQUFkTkhWaW9ERzRDTUhDSlYtOGRlb2QwVWtiMGVxZmUyQmRiMFdWSFBubGp4WFR0WWJFVnBUWTNSTklENXUxVlcwOE9ZTndSNkdEMkHSAY8BQVVfeXFMT19DUWpONHYyNGJ1M2hHNlFPcEM5aEtIQ21xSWJJZUpxdG1KbVRfY3hiRUwySXY0a2hpb3B0N0ozaXRxbXhZTnhNZkZQZnc4ZjJFSHVxNEY5Y1VMV1NvMVBDc0hkR0FBdF8wMDh5eWNRczhxMGJPdndHSVh3YTdHLXZuYmdiMkRkcWJfMk0wdGs?oc=5",
-      "source": "The Hill",
-      "published_at": "2026-12-07T14:55:00+00:00",
-      "sentiment": "negative"
-    },
-    {
       "title": "Reinventing Local Government in the Bay Area: From Incremental Reform to Systemic Change - Commonwealth Club World Affairs",
       "short_title": "Reinventing Local Government in the Bay Area: From Incremental Reform to Systemic Change - Com\u2026",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdXdTS2ZKWTBPd2JQdWhXVjJkQUUtMHJkdk95UENBdE43YmdsRXJoZ204bEI5Yi14bndSazE4QzhFQ3ZoRkxjQUZIeklhd3hZWUdTRE4zMEp6ZE1vWjFSTWtiTjNxX2xwcElqbzlFYkFSUzdoczF5dmt2TTZQbzRzUFh3WmtwWTliWFk3ZGxQUFRQSkY2MDljUHdBY29wRzB6Z1B5SndQdEMwTUNwZ3FVbEN0X0NRNW53NUVwTmNiUVM?oc=5",
@@ -218,27 +298,11 @@
       "sentiment": "negative"
     },
     {
-      "title": "\u2018Operation Dirty Pond\u2019 another black eye for L.A.\u2019s \u2018corridor of corruption\u2019 - Los Angeles Times",
-      "short_title": "\u2018Operation Dirty Pond\u2019 another black eye for L.A.\u2019s \u2018corridor of corruption\u2019 - Los Angeles Tim\u2026",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2ZMSzZsMkF2bVZvb1ZNUXB6Z094LVJVY1ZMT1ZjV1IzWnRaWmZzTUdfWVBSd2d4TjhQMW9qYUxabS00a19YYnNKQlVSUlRKYUxhaThoSjh6UlFjaHlpUE16ekZ6UFRRZEtIbDVhaEp0Z2k2My02WnZFYmU3aDd0aHUwQUxxM1E1Y2lwVUVn?oc=5",
-      "source": "Los Angeles Times",
-      "published_at": "2026-12-04T22:39:00+00:00",
-      "sentiment": "negative"
-    },
-    {
       "title": "$9M Pool That Was Never Built Drives Major Public Corruption Case: LA County DA - Patch",
       "short_title": "$9M Pool That Was Never Built Drives Major Public Corruption Case: LA County DA - Patch",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkFOdndyOEkzcWNoNS1jTE5LNUxhdENxWVZ6OFVjb3JDdmk1X0Z6bVdhT0J6LU5MWGZIV3BqRDJyUG4zTDUyejY4d3JweUlqZW53LWtDYmk3RGZaMGRJMUR4X2cyUk5iRzMtSVhxdDdVcnlhaDM2Zno2V0pPUXEzS2t4a0QtV0Fna1lGaWw4N05VemRYd3B3dnNqOXA0Wkk2a2RPajNQLUNGdElJa0d4bkFBRdIBywFBVV95cUxOYnlPbG5mNy0wVHp1VGVJckk4NkVLY1YteXgyWnVjRDJYVGFJNVUtV3JPWUVEeDFqSlppTm9vbUZHMVl4Nk02VDBtTVZKbXJHcW52NnN4OFlBUnBWOGkybkZxUVJQelh2NUtta2pVQlNKTnRwdDg1OElpU3FwSC1HLXJYaldnUHg3Tk1tQTBRZjEyd01pVWFBdTBBOUtoUVB6WXZPSHZvRFM5R0JRQVJlQUZ1M2Y5NUY1ZFZkR3VNWVc5aUR3UGEzLWRfUQ?oc=5",
       "source": "Patch",
       "published_at": "2026-12-04T22:37:10+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Williams settles ethics probe for $35K; AG investigation continues - Tulsa World",
-      "short_title": "Williams settles ethics probe for $35K; AG investigation continues - Tulsa World",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTVXZno4WlRpTHBCaVBsV2V6S2d2X2wtNllueGZjbG1qSmhKaEV3VDRYMkN0RGR5WlFwcmc3QVhSNmNBdVlwRFVna2ZsN1ZLN3ItdVdOa1lLODQ3bHpDeDBldGxqNEU5WTlMSmVNS1RzZktXM0hGbmR0OGNhMFE3SmlQMUNDUExXWGhXejMtcUdKUTZnaXhnLVBZU3dnUkMtcWhrTXFxdXZFcjYzZFZhSjJB?oc=5",
-      "source": "Tulsa World",
-      "published_at": "2026-12-04T10:20:59+00:00",
       "sentiment": "negative"
     },
     {
@@ -263,14 +327,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSV9XRTNKaUdYSzVEbVJtSFJRZVlFZ3NUdFZwLVExa3UwWWZWX0hJVmI5MGMyM0o3ck1kVXNZMVVMZ21Ddll6dnZxcWE1NlZod2RLSEZfVXJiQkNlclZOaFU1aDVxWmRpVi1BbnRaVmMxUUV2QXZJWnlIb3YtdnhUN0tLTHpTR1Bld2h5MzBSbU1BbHRUWHFhQdIBoAFBVV95cUxQdVBhYkh1dmE0YVZtVXZVRWh1dm8yRmFMcGQtVG5ET1JwM0dFenRoSkpkczZCOS1Hem1yaWZaVnZNdWVzQjV2VGJEZkNSVUU4X3hYd1cycXRFZjVWTmpEYVpQdnpSRzR1bTJOVGVsYk5OeDNxVklEU3d0MjNRMW80MTZ1Z3diWUhYSzVTck1RVjEtTXYwSW5fbHZ5Mkh2aEJm?oc=5",
       "source": "NBC Bay Area",
       "published_at": "2026-12-03T18:53:34+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Huntington Park officials arrested in \u2018Operation Dirty Pond\u2019 corruption probe - Los Angeles Times",
-      "short_title": "Huntington Park officials arrested in \u2018Operation Dirty Pond\u2019 corruption probe - Los Angeles Ti\u2026",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZGJjd0ctYVJSX3RIX3VTTVU4cnZqVFpkazhwYUdxZjVOVC12YnlYSlVyQ2p6R0NKRHNiWThUSGlsQXhwYkFQekhiaU1mMjdSZ2tISXFCcUNBMGs3MDZIakVUcmYtQnctMGxNblVoNHdvekIwWUdtSENkd1pzWjVna1V2a0ZtZzlWNVRSUllEMWxHd2JhY3dNalNtcUs5RjNSWWNPV0lYbVlpRVdIU2hlTGI4ZUxSajJveE1RQnIwbDdHWmV6M1BwWDgzcVYxNmdRZVZFdmQwNThmc2M?oc=5",
-      "source": "Los Angeles Times",
-      "published_at": "2026-12-03T18:24:20+00:00",
       "sentiment": "negative"
     },
     {
@@ -322,14 +378,6 @@
       "sentiment": "negative"
     },
     {
-      "title": "Latest Jackson County federal indictment reveals alleged corruption in real estate deals - The Kansas City Beacon",
-      "short_title": "Latest Jackson County federal indictment reveals alleged corruption in real estate deals - The\u2026",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOEZzNnhkM1IzYWpwQnRDMUFia053SWlreEtSUHhVM1pGeG4ybEV3WUh2YjJXT1JoOUYyQnZWcThJdTVPeUhJbFV4SFl0Ykl0Z0JqN3F4ZXd6S1ZPc0cxTEZ5TTltQjJTNEVVSmQ3cGFVeUdHUUxBQkJRLUhLS1pNR3NSal9mV2xyQkZxRFVMQ0NENDU2blJqcnhjX1hGc0ItSHNNLTFrLVBBSGZRN1JIb1AzRWNvSGV3bXR1SThiUHFfN0J6aS1XQWpNaWx5MTg?oc=5",
-      "source": "The Kansas City Beacon",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
       "title": "Trump\u2019s gutting of oversight bodies makes Congress\u2019s role more critical - Citizens for Responsibility and Ethics in Washington",
       "short_title": "Trump\u2019s gutting of oversight bodies makes Congress\u2019s role more critical - Citizens for Respons\u2026",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcVZnc2xfUlFiUHVUejUzY2VWRTNnMG1VeWdQVE1POWs5Yl9PMzJtX096aUN6M0dZNExvbDlUZUU2OGdEWDJyV1NvTTBBUkR0WUQwb2lSVHJRclRlLVNseHZ1OTB3bDEtd3Q4em9UNlZfdE1MbmRPYmQ3MlA4SEZEZU5KN0lLMEt2OWk5UVFsX0drd3VzaHBBb1Z5MWVaeVNlSEpoazQyc05tMmFpYVFjRzhVcGxleDFCUFJZZDk5bkVrc2ZSLXdvNEE4cmxZLUJhaktYaHE0RQ?oc=5",
@@ -343,14 +391,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc3BTdFQxVlVpT29xYk9LRjlwMmtWRmpQUnVvWGRKUWJyTno2UVpTSDRDcy1nNjRDSXMydld2LXNHTGd5RmN2S3lQamhqblUtRTBxcjRWVmxXbnc4R2xGN3ExOVRJTVRLQ3MzT1c5eGtmZjBxNlVGSHlkS0xQTzhRc2drQzhvM29uRkt2ek54U1Nnbjc3STdtVUhsVlFHZERmS3NXNERXZEVFUEVkTENLRGJoRW1iOGZLN1h3MGM3eWJnd1pJNGlZY2lFZ0c5N0hU?oc=5",
       "source": "Daily Monitor",
       "published_at": "2026-11-24T13:53:52+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Police probing city hall corruption filed \u2018inaccurate' info, says former mayor now asking for unsealed docs - CBC",
-      "short_title": "Police probing city hall corruption filed \u2018inaccurate' info, says former mayor now asking for\u2026",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWERSb0lvYnZqeGxYVmJCQk9jVlpvWGF2bVp4Ry1tVUtOcTh1QVhKcXJhVlNUdmZDb3QzVFNua1ZYa1d2NVEzemRoUkk0RzJJTUFsNWFoUTVvaEN4YzlYSWVEMDU2a0dCTE5ZLTdSbXBveGpaUFNDb0FfZDZGTmZTYVlJSWhYTFN6ZHVQTlU3aHM4V0draWV0NTlrRnZ4X1hJQW9YQko5MmNoc1UtTE5Jd1FsZWIzOElk?oc=5",
-      "source": "CBC",
-      "published_at": "2026-11-24T08:00:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -370,83 +410,11 @@
       "sentiment": "negative"
     },
     {
-      "title": "Former Jackson Mayor Chokwe Antar Lumumba sentenced in FBI bribery case - USA Today",
-      "short_title": "Former Jackson Mayor Chokwe Antar Lumumba sentenced in FBI bribery case - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSjlTUWhUQktZX0tuMlVZMGxVZzk2ZkxoOWlBdGM1TWVGenV2TEVscGp3N3lpVno5UmV0QzhCaE5BdDFESzVjSXBGQjlsaVNJendFYy1Yb3Q5a05VdEM0NDJaQXFyZUhlUUF1eHg5bGpsX0N1QVVtVGptcEVuZnRfbTkxN05xX1VjUzBib1NUNGxwZmZzRXhPZV9LTi1JemU1?oc=5",
-      "source": "USA Today",
-      "published_at": "2026-11-21T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Former Jackson, Mississippi, mayor sentenced to more than 3 years for bribery scheme - NBC News",
-      "short_title": "Former Jackson, Mississippi, mayor sentenced to more than 3 years for bribery scheme - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNWg5MWRDMmV6QjRKeGFUR0xHYXhoMFdKZTd3QjRBWEZqa1VKZlJ4dVhVNGtzMlpsMm00VUhzQXhhWW5feEl6NWJLREQ3S3ZXM19qZktzWnJRd19fY0J2WHRhc0s2T2FXR0FHd2hyUTJ1Sm1zeGctU2lIZVczMmR6VnREMjQ3dVRjY0hOd1JZcUc3WEpBUkZ6Y1FHOVQ1UE1uQkFwcHNTTFBBYXJaYldKVWpuVQ?oc=5",
-      "source": "NBC News",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Former Jackson mayor gets 37 months in prison for bribery scheme - Mississippi Today",
-      "short_title": "Former Jackson mayor gets 37 months in prison for bribery scheme - Mississippi Today",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2hzNGRDRzVhV0RTeWZYSFpnSXNuajItR0VWSFZfeTVFcW5OOTAyaXVvTExjZS1ReVYzM0dzOXpId1paaVBrRm5BUTZNU0FQYzdjaVBWT2IyTzRwdXVuQUFTWEUyemZUcHAyNWlzclFwSm5JbkJlZWhzb2FxN2lIZ1drTGZwS1A0Ri13?oc=5",
-      "source": "Mississippi Today",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Former Jackson Councilman Aaron Banks sentenced in Jackson bribery case - Sun Herald",
-      "short_title": "Former Jackson Councilman Aaron Banks sentenced in Jackson bribery case - Sun Herald",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xY09SVEJwbTg0V1oxYm42NHUwQlBiVVpzRTBfS3JLbE5ILS1YMUN6endPWkxtSENtQVJac3lLYlB6MklnYXdvbUhGMENxSFlGaVF4eDM4Rnd1a3RSSURibnByXzRiRnFSYl9lVk43R1NHZkJHWkp5X1Rn?oc=5",
-      "source": "Sun Herald",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Former Jackson mayor Lumumba sentenced to 37 months in prison for his role in capital city bribery scheme - Magnolia Tribune",
-      "short_title": "Former Jackson mayor Lumumba sentenced to 37 months in prison for his role in capital city bri\u2026",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV2xwdXN5QWhfVFp6LWtXeVBVZzBpamU3QllZSUdPZFd3Um1YZERQeHFReUNEY1dDbmM3R0xqb2ZMbllha0JERFZUaFI4bW5oR1NKbXR0NUxINThMS2pyS0FuWHdsb2Z5N3ZFNkRCY1E2aVJKa2JaMHM1RHF0N2lmVFVSTUc3MkhySVpYNTRCMXliZGdiRndDdlJ3elhBMTdpeFpaTUotSFl6ZDZsREFHdldaRl8tZ1lSYUVPWUNIUnNpdGs4Ymg5YVZlamtPMnNlWE02MmtIZWlVUFdZeGc?oc=5",
-      "source": "Magnolia Tribune",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Former Jackson, Mississippi, mayor sentenced to federal prison for bribery - The Hill",
-      "short_title": "Former Jackson, Mississippi, mayor sentenced to federal prison for bribery - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQODlaWWVqUlcxVGdwcmxTcHlsYmszdUc0QmtYNHBqVEFzV2FqenFROC0ydXpXSE9ob241SlBud2g5Wi1zVHdWRnREaUx0SHlOdl9abzA0RVh4NzNfTnR2WllhUFZWNi1Vcmw0bzhYMTFjeXE4em9MOWR3WUx2bGlPMHBtMTVDS3BK0gGOAUFVX3lxTE4zVzk1RG9YN29KNlZHR09OWFg4SDMyaERrbnBIQzhSak04cTZlNXhGUWxha1Z1VDZwNHMxVnk1UGxhMmQ3U0laWUpqV1dqb0VPeGNubGw0MndkMjl3eEJKLTBmLWhwaFZvdUhGd1U1cEJJRHpwaExVSzNXOXNFNEZaZFFjbW93NTVyX0ZBSUE?oc=5",
-      "source": "The Hill",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Thao Corruption Trial: FBI Tape Shows Defendant Lying, Prosecution Says - KQED",
-      "short_title": "Thao Corruption Trial: FBI Tape Shows Defendant Lying, Prosecution Says - KQED",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEwwS2pnTDdDdDlUb1l0MjJIMVNDNTlhUnhYTW9TOVpQUXNuZEFWU3NWYzd3OTBTSFBIcnFpZTQzR3l3RnpPaG1fSEN0X0xudjFsVG54dFdvRkZSZW9MNjd1S0FCcjFBZ0c5SWRQOHY2UXpDLTRUVWJ5YTlja0FySDRDd0FLUms0Q2FENXVucHc4MG1FTTl0NnlkbTcyWUFuaDZpVWhqaw?oc=5",
-      "source": "KQED",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
       "title": "State regulator became Kentucky\u2019s top nursing home lobbyist. Now he faces an ethics probe - Lexington Herald Leader",
       "short_title": "State regulator became Kentucky\u2019s top nursing home lobbyist. Now he faces an ethics probe - Le\u2026",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3ci1xTXVqSmxYQ1dEVEJSSGhTZmtJSXJ5RDRqS3FTNTFaNmRKUWQ4OHctWld6UU9CczdKdkhQQXFSY29fWmM0ODVyNUMxMUJLYWw1eUxLYXRLMFlwTjFEM0hSSll3TjNwbXAwYW4wcFpOOHNCTDFSb0V6SdIBe0FVX3lxTE1ITlFlMjVCTXpHQ2VzME9TMUJ3SEw5Z2RDTzFnMmJnbzdnZnMxRE5mMGpfaFNOYUFHS3U0aU1PTjRCakpZMzFITlFtbE1XZmZjX1UxUzVyZzBldS1VRm5jdm5seHg2cVV1dmdXY0ljODVPVU5Way1aU1R4OA?oc=5",
       "source": "Lexington Herald Leader",
       "published_at": "2026-11-19T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Former San Leandro councilman details own $2,000 bribe, massages from prostitutes in Sheng Thao trial - The Mercury News",
-      "short_title": "Former San Leandro councilman details own $2,000 bribe, massages from prostitutes in Sheng Tha\u2026",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0doRGppX09EVjVwZHFZejY1THkySl95dDlOOFNOd3R5SFRZRTdpbnpZT0Zuc1hDVHZNWXluZ2hROVFSZlBDb2t2NjM1cVZfc2YySE9ZY2FPWE52enRBR090VTJaZXJaazdjbTd6NGV3OGNuVVVEZHBzLWNYcXVlZ1Rka2VMeVFVa1JqNEJTMjhJRW8?oc=5",
-      "source": "The Mercury News",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "\u2018Sexual activity\u2019 on Vietnam trip described by Oakland corruption trial witness - The Oaklandside",
-      "short_title": "\u2018Sexual activity\u2019 on Vietnam trip described by Oakland corruption trial witness - The Oaklands\u2026",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2I2dHhTYW40ZU9RWnRPdGFybjRDcDFUaGN6cHVFTHBLRjU0T0FsSDdsQWR2aEpmbmZ0a2oyaERobms1RUtHdFgzNzRhRjU0bzE5dDNadlBJMXVuYzNzakZvUWxvdGpCUXFjME1EaktNRktjUkV3RGZBdzFnX1ItMmViQzk3elY5RXVWTXd3bG5kMXVfMllLa3R0dk5Qa0tHdGRabi13?oc=5",
-      "source": "The Oaklandside",
-      "published_at": "2026-11-18T08:00:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -458,17 +426,9 @@
       "sentiment": "negative"
     },
     {
-      "title": "FBI raids and a recycling firm: how a promising US mayor wound up at the center of a bribery scandal | Oakland - The Guardian",
-      "short_title": "FBI raids and a recycling firm: how a promising US mayor wound up at the center of a bribery s\u2026",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNXZNZmdKR3RHWVFLckpfbURZMjIzM0tuaWdGRkRfTWJzek80RVk1Rk94Y3FRMWt2ZlR4d1psN0RsSWttS19kYmpVOHdfMm1paEkwUUJXR0d1TW1YaEt5Nk1pZXFZLVVGbWR1Tk9rZU9ad1hwa2ppNlV4OWZWekVBbGY2ZllBQ3doNHNTdWJwV0k?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-11-16T08:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
       "title": "UK ethics watchdog chief steps back from role over sexual misconduct claims - BBC",
       "short_title": "UK ethics watchdog chief steps back from role over sexual misconduct claims - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lWXlUWU9oeXVHbjJUOEI2emRYbjBmZEk0UkNBYTh6cmFyMEFqSV8xbzhMbTVmcE1fM29KWlg0X3plUXphSTJJRm92Zll1cEQ4SzhFdGtHd0N0cms?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IekVRZzNZcDdyZ2pSTzhCZ2pQbE5YMFRfZ0tRYzZZV2FQbnFvYTkya2dweFlRckFUelBsbHF1dGFmV3dEaVphU09uQk5Vdl92SlV2QjNvSGNaekNNeEE?oc=5",
       "source": "BBC",
       "published_at": "2026-11-14T08:00:00+00:00",
       "sentiment": "negative"
@@ -480,9 +440,57 @@
       "source": "The Lawton Constitution",
       "published_at": "2026-11-14T08:00:00+00:00",
       "sentiment": "negative"
+    },
+    {
+      "title": "Oregon opens ethics probe into ex-transportation commissioner - Statesman Journal",
+      "short_title": "Oregon opens ethics probe into ex-transportation commissioner - Statesman Journal",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNenNTVEV2QTB4Y2llcno1bkw2NUFVRWlQUGp5TGFrWXlyX1JMQmZaeGpvMmJmVjcyTVFCbEtpbTRoZkc5MW5ZOWM5QWlhYWxQZWNUamJVS3pkalhXWk83WkxSelFDQUtKZzdNY09KcTJ2SldsRkNKX0duU1hIT19XOW1ydEsxbC1pZHZoNEJBYjJNSkVPYzFESUNCNGFQdVFqcVdzRUpZWUw5TDE3Mlg5MUdUVFJwUUNGS2RBbFJtYXcxVU5TbFVaWDIyQWdhWWFuTEFycG5JNm4?oc=5",
+      "source": "Statesman Journal",
+      "published_at": "2026-11-13T08:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Oklahoma Ethics Commission leaves investigation into Rep. Danny Williams open - KOCO",
+      "short_title": "Oklahoma Ethics Commission leaves investigation into Rep. Danny Williams open - KOCO",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmdvZWNnOVdaYktoblU1anVuOV9mek14bDhPOVZqQ24wYjVVTWd3ZG9pNVJYRU50bjNveDE0eVVab1Z1M1k2bUtuQ3NNMXVUci1WclhjM1VFSTRiQy1TY2daa0w4VWY0OTc5NjNwUVRSTGJQbUJIRTNjTmtjZ3o4dVN4WnFMTjdhcTdIajU3OVFabnhMcHoyRkpPMFFXYWJhTTZPRzhTSmVRSnU3X1E?oc=5",
+      "source": "KOCO",
+      "published_at": "2026-11-12T23:19:44+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Building an Anti-Corruption Agenda To Restore Faith in American Government - Center for American Progress",
+      "short_title": "Building an Anti-Corruption Agenda To Restore Faith in American Government - Center for Americ\u2026",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU091Z2ZQX3hneDlBTkFlUFZFVmZmc3NQa0RySWx6MC12OU1iVHRoR3RQaXpSeGNfNjNxOTFVTHNUTE94YWlJdzYtZ1ZMQjJfLWs2QUJNQjE3Y2tFTFlZRmREMG45Q25ocHVZZWxBeEl6dllLbjlYOGZGVzJfa2NFeGhUTTBvejNMbV9tcm12S01SOVBNUkQ3b3NDUk5JRjU1MmltTkpST1lBTUpFaXUyOVZ3Mi14LVE?oc=5",
+      "source": "Center for American Progress",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Democrats don\u2019t have to choose between affordability and accountability - The Hill",
+      "short_title": "Democrats don\u2019t have to choose between affordability and accountability - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN3hxd2dxNWtCd0NJMVBrVVhaalNxYVNMdWlVR05VOEhlWkx2QmhndE1aNDZqQ19ua1BTNGNCYUU4NGVoUzdWWFhVRnhBN2dPdGxkSlgxaEUybUxscjZhSGpHcHZ2VGhTaFdPOUNtZUg1RGp2YUZBLUhpQlNsN01lWlJpV29TRkJQOC1EOXFfRmhkcE3SAZgBQVVfeXFMTXg3eXR0VU5fVnRPRmRGeUZHSEIxOGdCTS1CYUxFWnpMdEVPaHEzVWk2Q1l2M19pNFFIM0I1MWhmM1FNNllSeW1TVEFOQ2wzckY1dnRuSlFYSTlxemxGYlBURFdwM2tEQ182azlNUGdycy1wUmhIUW1SczhuMjBaNF8zM2ZralVjZGs5U0lxWWd2YXlLTmJIYzE?oc=5",
+      "source": "The Hill",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Oklahoma Ethics Commission to discuss Rep. Danny Williams investigation - KOKH",
+      "short_title": "Oklahoma Ethics Commission to discuss Rep. Danny Williams investigation - KOKH",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZURYTW5QTzBCZTN0VGN1WVRPUTAtbmVKejB1c2hlS1BuY0pIcy1JSzE1U3RYbFhyZ1pueDlvRXBzaDBkQUhRNlkxYUw0aW41R2ttM2U2cjhWeVZhR1RvWi0tc180eTJVa25rUFRncktzMGhXcXRHNHpwbUpSdTNUM1NsUTd4Z3BldTJJOGZObVlIdGtGaC02eFF3TU9jNUs3c1E?oc=5",
+      "source": "KOKH",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "sentiment": "negative"
     }
   ],
   "nonprofit": [
+    {
+      "title": "Dana Williamson sentenced for campaign fund embezzlement scheme - ABC10",
+      "short_title": "Dana Williamson sentenced for campaign fund embezzlement scheme - ABC10",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN2FKMGUtSXl1S0dQZXBWVE41S253YWJWbzQ0c2pvc05uR2gzZEFMd2x1bThlU2dQeW1lMTVETHBCLUZrdkZqbGxZN19lM2pWbkhnQzVvUVJWSFlQT2p6N0F0NmJMNjNSc0FYVGphQWNOQ09FTUUzeU5Xb0RHMW9IR0JIM0dERjJHS3pWaDhIZ0NPOTdUR1F1TlVTZTBnUUxvX2FDNlhNWGw1WUwyS2txS3lOT281eUJCMnRrcW1TNDA4a3h4c3ZuWnhoMXdiVXZvaGN1LTN4Sl9vdS10blpwcGdn?oc=5",
+      "source": "ABC10",
+      "published_at": "2026-12-10T19:21:00+00:00",
+      "sentiment": "negative"
+    },
     {
       "title": "Eye On Illinois: One chapter closes, but public corruption is an ongoing story - Shaw Local",
       "short_title": "Eye On Illinois: One chapter closes, but public corruption is an ongoing story - Shaw Local",
@@ -492,11 +500,27 @@
       "sentiment": "negative"
     },
     {
-      "title": "Kim Yong-beom Leads Capital Market Reform Team Amid Mixed Reactions - \uc870\uc120\uc77c\ubcf4",
-      "short_title": "Kim Yong-beom Leads Capital Market Reform Team Amid Mixed Reactions - \uc870\uc120\uc77c\ubcf4",
+      "title": "FCRA Bribery Probe Reveals How Officials Allegedly Sold NGO Clearances - The 420.in",
+      "short_title": "FCRA Bribery Probe Reveals How Officials Allegedly Sold NGO Clearances - The 420.in",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OYUdFQ1d4d2lPaldpU0FNcXdod1F4ZE9BYm8wZkg1ZGJIRDkxNk8zQVVrb040MXRpeEM4OE1pTHNqTEdVWXNPN1EwM1hlbUd0amdNVkVHSVZla0w4LUVqREZR?oc=5",
+      "source": "The 420.in",
+      "published_at": "2026-12-07T04:21:46+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Rs 60 lakh bribe, senior officials involved: Home Ministry corruption probe - The Indian Express",
+      "short_title": "Rs 60 lakh bribe, senior officials involved: Home Ministry corruption probe - The Indian Expre\u2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS2UxR3RJM3JWa0NCR2hTN1o5Vm53UUpQa1lOU3VXQjBCQVBxLTIzMkxhSmRBZ081Q0Z5alAwOTVBRDBsUlF4VmNFMHNfQmRvZklXTlVaLUY2djRIOTJ5QnFzNmpEUkoxeUFpQWZhYlVCZFJpeXlOb3QydVJRWk9rbHNWVE9VV1prVDZ2c0doc3lPUGM2VWRQYjF5bE5CNTJNRDdnSTJTM0hvcGx4V0hIS9IBtwFBVV95cUxObnl1dEU2Q1R4OXhyZjJ2M2tQOXl3azBReVBzV3R5RElHbXpPVndwRUlScWIwWHpES01PWE9qVy0yc0RpY190UnUzSW5rN3VTNnEzYnJ3MjVyU0NlQWZtUVMya1JtR1NBQkdnWi1kcUlJLVNJM1gtdVJzWWxha2U1TUVWVEJqdmY5cFZOWEpBSTFGOFp4eFZZS0h4U2tYTkVBZ3dCdEpWdkJYSk81X0xDRnhZMWFXTlk?oc=5",
+      "source": "The Indian Express",
+      "published_at": "2026-12-06T23:50:31+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Kim Yong-beom's Capital Market Reform Team Launches Amid Mixed Expectations - \uc870\uc120\uc77c\ubcf4",
+      "short_title": "Kim Yong-beom's Capital Market Reform Team Launches Amid Mixed Expectations - \uc870\uc120\uc77c\ubcf4",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVgwLWEtWGswclJfRmFFVnJfSEE4eENreDVKTzdXb09uY2lPbDh4ZTBmWTZtdHFfdWlrd3JxVC1DVkhIUVRNQl9nakpkVWJrRU9uaVgzMFhiRnRTT2Q3UUNQX0YyaDhILS1ib3dkSVdabWswLUx6c0FmZmt1YnJta0pTUDZteWVtWFlNLURR?oc=5",
       "source": "\uc870\uc120\uc77c\ubcf4",
-      "published_at": "2026-12-06T11:33:03+00:00",
+      "published_at": "2026-12-06T16:03:25+00:00",
       "sentiment": "positive"
     },
     {
@@ -508,11 +532,27 @@
       "sentiment": "negative"
     },
     {
-      "title": "IRS Warns Arkansans of Giving Tuesday, Holiday Charity Fraud - Arkansas Radio",
-      "short_title": "IRS Warns Arkansans of Giving Tuesday, Holiday Charity Fraud - Arkansas Radio",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYWpkV1h2dUJ6MEN0WVptb3lVUzN3YnZDQU1nQkRic0dKbjdFeURveDVhdy1McTRQb2MybV9wcXR5WmhxNmpEblNnRHc3QTBpaGFLOERVMkV3TVY5Mm83ZVVXc3dxa0JDRkdyaWN2RTc5WHlPUlA5aTJRVTItc3F6Ujc5VUFNbHVqN25IV0JMR0NGblBrMkRFZDBUNWt4UQ?oc=5",
-      "source": "Arkansas Radio",
-      "published_at": "2026-11-30T22:46:22+00:00",
+      "title": "NGO director with \u2018Datuk\u2019 title among two remanded over alleged bribery to protect criminal activities, land dealings - Malay Mail",
+      "short_title": "NGO director with \u2018Datuk\u2019 title among two remanded over alleged bribery to protect criminal ac\u2026",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSk1zZFJMTXd5T0FmeENNSlcweXVGSWFwTEphOXh1ZFpVRTJtU1luMmlxX3BMQzhWdnQzaF9EVGkwSXk5ejY4ZTY3TDRWRU5oTFVfT0hLSVV6M1ltOS1jRnZ3ZTN4QTI5WVpDdmR6Z3V4Vzk0ejNWb290NE4tMFBtYmhtel9uc0tpXzA5UjBaZUJKMGlnTEpvYUhjQ0JBaVloQ0VFeklZVlZPZzhjX3pMQ1A4Q0VSb3pwX3BEVENjNkNsTzQtSEpnT2NHSVFNS0ZHQTExQ0V6VGFTY3V1a29nUE11NmRLOFFsei14YXF6WUVZek5WUWs1UERMWmNFMlNpOGfSAYcCQVVfeXFMTlZjZlZ3LWY0TVFvS3FuaHlGMG1qRk1CaWdhdU5GSGdJV0VsRTZZRFBoUFRROW1xbVZoVlRFZ1hjbXFUWDNtWmpDSHVERkdXQWk4eThNeTItRWFjcHFyRDFSTGFFN1lSTGVoYnVJcUpVcWE2a2xtOHVtSHBLVmgyaEQwRG1hd3Q5ZmNla3kxSVN4aF9ZYlBQdExIU2NjRVhnRXN3N2Z2Z0tMUmN1VHd2dXVRY3QzSkxJanJaMVUzRFJhdGM4bGY2NjBrc0NpVHhGeDdEWXNRNlBpV2hLTjlCNHZjYzFNLTRNMzdwWnIwX2Y4OUxWcUZkdHRBeDBBUmlTVUppdDZTYjQ?oc=5",
+      "source": "Malay Mail",
+      "published_at": "2026-12-02T02:26:04+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "MACC remands NGO director with Datuk title, another man over alleged bribery - NST Online",
+      "short_title": "MACC remands NGO director with Datuk title, another man over alleged bribery - NST Online",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQXBoOXRMUzdGc0JqbHpKbUZyc0JSV2VoQm4zQmxjS3ZzQU1Nc3hzc1g1RWhuQUdoVHV5b04xenVjQVAtNU1Dem1weFUzS19KM2RMY3FpTHpMdGx5Z3doSVdwVF9MVHgyTmExbjZaTkR3TU5qNFFzOFYxdlpVMVR2QnktaVRIWGdJZEYzOEJobjllMXZUZGVjTV9RTFZlanVNeTdsa3hBRFQ0YWFraTlvRm16b0RxSmFGOXZVZjBn0gHDAUFVX3lxTE12RnZzSVdQY1NwbnVxM2FxZTVnSTIzcjhyRTZxZFE0bWt6XzM2UHpXRk9sM2VXUEJzZWxnbVVQcl9LRm5Ed0xDa0tVRktJMTBWV2NhR0tCY0N0YTRPdUotd3ZIbF9LcDBCNHdfN1JBVjJPM241MjBOY3RGaERtMVEwbGh2S19uV1lhZVhWVDFvdGxFQkVSYVEtSFI0bmFZeHBZQzJiQzdDczhkWm5XdlAyaW5ENmgyLWpONU51ZlU3SWg1WQ?oc=5",
+      "source": "NST Online",
+      "published_at": "2026-12-01T11:42:38+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "\u2018Datuk\u2019 NGO director among 2 remanded over alleged bribery - Free Malaysia Today",
+      "short_title": "\u2018Datuk\u2019 NGO director among 2 remanded over alleged bribery - Free Malaysia Today",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSC12N2VBTkhTbnZMamw2WGZGa1NKUTI0dG5tSGVEZ2g1dks4Q1N5eWtLR2NJdWlWVlh3UG1Pc19VbFc0OExGNVNOcW50YXNjLTl1NlZQUHJzcEdidExxM05SVnZ3U3J0ckgtVElyWDg0NFVJenF3Z2hadUxmUDJld0V3bGJZWFRkVlZvZ3hLdnVLZnhDcDg0bWIxYlFFczVFalBjTkNwdDhscmJ1WTlwbWxVLXEzS2la?oc=5",
+      "source": "Free Malaysia Today",
+      "published_at": "2026-12-01T08:00:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -532,11 +572,11 @@
       "sentiment": "negative"
     },
     {
-      "title": "Vancouver police officer arrested, charged with theft, fraud and breach of trust - Vancouver Sun",
-      "short_title": "Vancouver police officer arrested, charged with theft, fraud and breach of trust - Vancouver S\u2026",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnR0YUNJdjlmRWo5RmlybzJOQTdQMktnV2owc3psQVNjbTRGakQwMG5ablJpcGhyVmo5emhuQUhIOW9GcS1pYUtBLUtpQ29KQW1aSnd5MUNSeGd4RjRJa0JvOWNmZ2YzbFBwSEtHdHBuUzBRZVBjSkEwbE1VT245bXItdVZRS1Y0RDI4U2hFTFRnbkRKS1pCUk1NOGVyYTRQZ09wZVdTSVc3Vm15alE?oc=5",
-      "source": "Vancouver Sun",
-      "published_at": "2026-11-17T08:00:00+00:00",
+      "title": "Call for Grant Proposals: Strengthening Civil Society Engagement in Anti-Corruption Efforts (Congo DR) - fundsforNGOs - Grants and Resources for Sustainability",
+      "short_title": "Call for Grant Proposals: Strengthening Civil Society Engagement in Anti-Corruption Efforts (C\u2026",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2ZlclhGR08tWDM4SnRpOHB0ek5HdjZ4LUthZm9GaXRhM3RCd3BfT0EwTW5RNm1LRVBCcXRWUWlSV0V1c1hqblNzZmN1cEV4Nm5VRjhVNGhlUG9BNExVZFlpUHVENGd1VTFCdlhMV0N5clAzUWRUMzNsR2V1MXlrc3AyMjhjNVFvZGxYRExTWk5JTG52eHktSFQ3T201akJOdV9JdW5rVFJjM0JsQlZ5Q1p1VXlSd1FvcE9XQTI5N1FqSEVZMW5tatIBzgFBVV95cUxOTG4zZVJldUxpSTNoN2Y5WGVPc1pIVWJ0WEJGcUF3R1BXdkdpWWZib1BWU2RjSWpZcGpURGZ2eE5RU1ZLMnlmTmctUUl5RG9sNDhnWGlnZm5uZkJ6ZVFPb0xLNk4wVmo5bHE2WGMzakxiaTlhbjc2NHRsVUxBUWIwbkNaUDgxdFJta3FsMDJEdUhRZzFLX1F6UGZnc1NBcXlOYXRXcnZPcXExUEtja3E1b1g1QzRtTjZLbURsWE9iSDktZENDbmFkWno4SE0zdw?oc=5",
+      "source": "fundsforNGOs - Grants and Resources for Sustainability",
+      "published_at": "2026-11-18T06:51:22+00:00",
       "sentiment": "negative"
     },
     {
@@ -544,6 +584,14 @@
       "short_title": "Woman accused of $500K charity fraud says \u2018there is more to my story\u2019 - BradfordToday.ca",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXV2VENoX1oyUlJNQUJwUTM4eGpXWVEyYUExR2ZGMk1tbTMwcC1WUm14b1htNXh3YzZyODZTVE9BWHprVEZYZ1JVa0c0TndqdnRuY0NPaXo3dVllX2w1TGZ3Z1JPVno2dnRaUFcwYlBNYUxycVQwblJJZy05eF9VVXFrUzdVVkI0dE5jZjNyYzEweUltQ0owa3BaTlRiNVRNbEI0VDR3?oc=5",
       "source": "BradfordToday.ca",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Vancouver police chief alleges officer defrauded kids charity, 19 housing investors of $3 million - Vancouver Sun",
+      "short_title": "Vancouver police chief alleges officer defrauded kids charity, 19 housing investors of $3 mill\u2026",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EWmtBMHgzUFVaTlhLZ1lTelRuUWFpZkhaUktfTDQ4cE16a1ZpRTduNGNpZ3NJTFhHa3BVSVUyX1ZSUXBRalUyaU50aTdpRGEyMWxTajR3NEdWU0M4Vy1YWE1ZRjNSMGZmWHpkTENXTTEtVHlDSGZB?oc=5",
+      "source": "Vancouver Sun",
       "published_at": "2026-11-17T08:00:00+00:00",
       "sentiment": "negative"
     },
@@ -585,6 +633,14 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTX3hkdXhiOHJOM1VuT3IxVU9hRVYzc0dET0ZySERKdW9sWWd1VW5DLURFMm5PeFNrbTJybzdVaGNLMW9DbExhUXZYUFgwN1VGNzZsRzN3M2VpQnZqaVpfdG1VVkJCZmlkakd3Q2ZCRWRQZFdB?oc=5",
       "source": "UL Lawyers",
       "published_at": "2026-11-09T08:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Former Miss Thailand arrested over alleged charity fraud - AOL.ca",
+      "short_title": "Former Miss Thailand arrested over alleged charity fraud - AOL.ca",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORGdfNDYtMFNZWkI1cVpFNlJxeGlFMjlRa1ZHSy1zalRMeEJ0ck41anV3dUN5OG5INlNlOUxwaEI0c19TcDNuTkpvMUdyZzlwQ2ZQdEx4V3JzdFlpT0FsMHNSbDZCd3YwQ0wzenRqeGNDbXFVYlFyTUNHbGFXYWFOYVdQbw?oc=5",
+      "source": "AOL.ca",
+      "published_at": "2026-11-06T08:00:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -657,6 +713,14 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWYyYTJEVHNRRUNfeXVFVVVLV1RzODkyel9PYlh3VjIxMG8yR2ZRQ254elVpZW11a2RFTF9JQ3FVb0pCaE0yMlNmT1BqTHVHV3hWNVBpaDBNakszUk1waVB4MG9McHdTRERxOUdiMmd5ZGFtZzVXUUVrc0hXcFV1ams1QmFZUjdXWV95YnZpZlZNUFFWX29jdlpuSkhRU25VWHJmSnh3TUUtQ1hDenhB?oc=5",
       "source": "Peoples Gazette Nigeria",
       "published_at": "2026-10-29T07:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "ACB catches them, the system delays: NGO flags a loophole in Telangana corruption cases - NewsMeter",
+      "short_title": "ACB catches them, the system delays: NGO flags a loophole in Telangana corruption cases - News\u2026",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUxjYnE4ZzYzQXdYQWxHSnJ2ejVXX2xHdzZyY3VQZjdOMFZjVFFxc0tZaGwwbThOOVRMWV9NTEhLRXlueTRCazhTVGktMUk4R2x0RnJPREw3NEZjaHRWRmRIeG94RXAzVGZhQUNQdUN0NDE2VlFyRmtlWnpLRDhsMkg1dng2c0ZDdzdCemMwcmRUTFp5MnM0dndaMFBBYUxRTXZjWnBhX1RpT05ZRU9pN0I2LW4wZXN2bUlaMlhaYWs?oc=5",
+      "source": "NewsMeter",
+      "published_at": "2026-10-21T07:00:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -740,11 +804,35 @@
       "sentiment": "negative"
     },
     {
+      "title": "FCRA bribe cuffs on 2 officials: NGO registration racket puts home ministry under lens - Telegraph India",
+      "short_title": "FCRA bribe cuffs on 2 officials: NGO registration racket puts home ministry under lens - Teleg\u2026",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNczAxODRrdUUzbFpsN0xCUmZHSHJRLWFKTjNwT01ld0g1WWZSSE5uOTZKZ2VXbkY2ZE9STmZ0cjl2cWRvRkVjNnFrcUZtSUVueTI3alR2dnNqdzIzTWgtTnYzTDZQTWJoZmhVcVNtLWx2UVFILXRCNDhsZ3ZzREtUSmMyWGwwYlZaN3lHSlpTRkliZUpFM1ZDSDBHZkhVbFc3WWs3djVobmJuRGQ0WTdBdzlmQ1hFUVNVQzVOTnJBeEpYRlM5ek5SaURFdmdDVkXSAdQBQVVfeXFMTnp3SjZ3SlhfQkQwOHJlaFhDMkxyZWMzaXQxeVhETVlKMm9oWVZyTlNETkVYQ0xLWmpHVi1XQUJ6bGdsb2oycjcxNnNvZ0Z5aDU1eFBKdzNUV05WazZxT2FuVlZKX2JxaWV3aVZFRVJHTGJwT1hSaUk2N21RMGdxeGpnMGlIUmpFSVhkcDE4X205bmp5UkFKVXhQNUJrWkdQMDBtcDJPU0lIS1RscWd3bzVkSHlvVUlsRlNMNE0tT1dXcE55SEFRM0QzQ25IT1RQVjdWYk4?oc=5",
+      "source": "Telegraph India",
+      "published_at": "2026-09-30T07:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Two officials held for seeking bribes from NGO for FCRA registration - The Hindu",
+      "short_title": "Two officials held for seeking bribes from NGO for FCRA registration - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNFdVTGdUNE8ybjZrbXhGaER2RGF0N3JYTGRzOVBHblNWclV5MEI1aVAtYWwxYjRSN0JZN0dxS25sN2xjemtlYjRib3h5UHNCOTFfQ3YxLVdkRFBrcnlvNnJEaWw3eG43NllRQXVlaXZucVZncF9vZ2hEYnU3ajN6MnFZTTk0U0FoT29SNWNxbjVkVVpMYnhLM1dHS2ozRmIyNFRuU3dzYzdGdjRxdEx0bjMzM05TamdUcmpNMTNyLWlCVmZMWWEwakFPcC1FeGgzYkxlVG1hblfSAd8BQVVfeXFMTnpIaGtkdXNmbE80Q0R4Z3NadkEtclRSejRtb2NNUVFyOWlXRy1aNTVnbU5HcWZJandHdUF2ZWFDWE5NdG5KdFZlMkZfYzV0X2RUeVBJbTlQWnl1RkhWRUhsN1AzQUlfc2d1TENWa056cmstQi1qcnFSN1Z4RnJ5ckEwTEwtVHBybHRwakhFMEJMWWdOU3Raa1dKNXhpOUczcl9xY0dPblVFc3d5YW5kSWJRYVUxZlR6dHo4QnVZMEVCZ1BYWFl2RjRUU1A4WTB0NnFWX2VpN0pjRm5NMzM4OA?oc=5",
+      "source": "The Hindu",
+      "published_at": "2026-09-29T07:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
       "title": "Johnstown man sentenced to house arrest for role in charity fraud case - WTAJ",
       "short_title": "Johnstown man sentenced to house arrest for role in charity fraud case - WTAJ",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1AwSVUyMlVHSWctYnhPbVZTNUhsekEtWFJVUTdqSWZTdEVuMGhhZ0xSQVpiVW5kVXF6Wjg1VkNoZW14YXVwUDBncEZaX3pCMmN3c3NFQW5jMnpFOVBLM3Q0dHdpZjRkWFZSWVBFUXNuVWZFT1ZpeXB5b1dncVhvYWFYZ25NLV8zbHVoeXY3NzFYTV9OMHU4dGhCcUtkMVEwSmIzeGs3Sjl4TnNxQ2k3QU1DVkNTNmJtVXfSAb8BQVVfeXFMTXVhTmZnY3dEOUlabV9tUjA3aUxMcUhmcm9zb0ZpeDFlb2tSTVlFckVDcVpQRkRFQXZINzdXMzVmTUJGMkJPckNVNVpSYXhFSUpTSVp3c0JtRzg2MUlmWjVhRFN0b2ZfdnNtUzRmUnhaY3VnYXpQdmZ3YkdPUVhUODdoYzI3RklVTEk3b2VrQW53WUxpSDJIb3Z6YXZScjJKanJQb2FkM21CVV9pcmF0d1lKNUVtNG5STkg4ZmdYZVk?oc=5",
       "source": "WTAJ",
       "published_at": "2026-09-25T07:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Call for Proposals: Fight Against Corruption under the Internal Security Fund - fundsforNGOs - Grants and Resources for Sustainability",
+      "short_title": "Call for Proposals: Fight Against Corruption under the Internal Security Fund - fundsforNGOs -\u2026",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNajN2TDNjZ0h2TGZtNEFINTVtQUpjMWZJd0twcWt0U0MxbUMwX3R0U1BSb0lGLWVQMGJaODdKeXlyZ1cta0J1ZEx1NU8xUi00UDI2MS1WZ1NmcFdaSlgyd0kwMUpWOUF2SVlQZnZsQjg2ZTdyaHhkTDNXU3BVMmNTSUFNdjc2RlBhSDZtalhCSHUyNXZCMy1HVVBpbFBSSzlENUpVYlNFaFhZQXU0bnJtOG10M2VhbWRLbHhRbWVCb2x6QXFQcGM3TVdJUdIB0AFBVV95cUxQQVFrNE5lRjJFMmp4MF83R05pWXl6MjNnbVZ3TnllTUVudzh3OXRYa19wY1REQ0JFWWgzbURoWmEzVnpvVVR0aTBVLXpvWFd5NldiOUVDRzF6VVU0T3hTdmNWTGhSX2dSRzJFclJyNXdtNlV2RlF3cXpMU0ZKM1BmSUk4bzB1Z2wwUjd5YW1kRlliYkNIemVFeDh5bElWOXlGZ3o2dnFmS0JGQzczSDdsWHhCYlBqRkZkRHpiY1BjTUdkcWxyMDhfM3NuR0I5OFhw?oc=5",
+      "source": "fundsforNGOs - Grants and Resources for Sustainability",
+      "published_at": "2026-09-24T07:00:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -780,11 +868,11 @@
       "sentiment": "positive"
     },
     {
-      "title": "Vancouver police chief alleges officer defrauded kids charity, 19 housing investors of $3 million - Vancouver Sun",
-      "short_title": "Vancouver police chief alleges officer defrauded kids charity, 19 housing investors of $3 mill\u2026",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EWmtBMHgzUFVaTlhLZ1lTelRuUWFpZkhaUktfTDQ4cE16a1ZpRTduNGNpZ3NJTFhHa3BVSVUyX1ZSUXBRalUyaU50aTdpRGEyMWxTajR3NEdWU0M4Vy1YWE1ZRjNSMGZmWHpkTENXTTEtVHlDSGZB?oc=5",
-      "source": "Vancouver Sun",
-      "published_at": "2026-09-04T07:00:00+00:00",
+      "title": "Grants for Staff Exchanges to Combat Fraud and Corruption - fundsforNGOs",
+      "short_title": "Grants for Staff Exchanges to Combat Fraud and Corruption - fundsforNGOs",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaVBFcWpuTVdPREswR2FSem5aTy12ZHg0X1U3bFU2YWFKVGRER3IyZ3dXRU5vTlZweE5mRG54SHJuRHRvbFJkSXRrZU5hY3ZJaFplZU9ENE5obW1OSzdmT3BEcTlWZzMwOW9QQVE4aTJidUxtMk45MzF1aTYyQjNvOG5xMTFhNjJNajhPclZGZEtPWlE4bEJvQUpSbldkZzh0S2tJUV80c0xUek8tZ3dR0gG0AUFVX3lxTE03NktHQk1SaDgtWDJwYkJjZFMwQTZPemhWbjBkbjI3MnQ3M2ZVOFktc2xDU052NXpWM0pzUnliQWFuTGFmVHpYUk5nSy13RkZqaFZUV2tpTHFZaU02RnRvOVZSYnA4aWg3YjVKdHV3NFhLU2I4TkV4Y2JiV09KUWNqTjVncG9MeXQ2QmUwNkNILXlDa1NWYW1POGdSQnlWVlNiRU9XODl1UlFIOGRoSWFURzgxMA?oc=5",
+      "source": "fundsforNGOs",
+      "published_at": "2026-09-03T17:30:13+00:00",
       "sentiment": "negative"
     },
     {
@@ -812,10 +900,34 @@
       "sentiment": "negative"
     },
     {
+      "title": "MP Mulyungi apologises to \u2018Life Water Canada\u2019, clears NGO of corruption claims - The Star, Kenya",
+      "short_title": "MP Mulyungi apologises to \u2018Life Water Canada\u2019, clears NGO of corruption claims - The Star, Ken\u2026",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPM0NEZHU4UncyZzhLbEw0RUlKZ2g0R3FLd0lLX19QSDdyWFo0ZjJoWG4zbGxiaE0yTktPaVg0czB0Z0xIMXlRYVFzaG5WSHZWWUtXeXJGWWRUUFhZUzlHTkw0SUtRbUd3aXFUWDlVUDhlaVN6WXNiTnBjZUxmRnFTVHN5b2FWV19aZ2VJOXR5YXNMRUdhenBlXzlFWnJPb1ZuYTdFc2hsb2Vsb1JXdnM4SldHdUNsTFR1T0NHbmFVZjF4NUhwNThDTk93Q09IcV9pYlc3dVM0QllORVBnRlpBY1h6X3ZFSHZucTFKVU1LYURfX0V5MWtOSXpKN2pRUzZ1VTFIZzktblc3Nk0?oc=5",
+      "source": "The Star, Kenya",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "MP Mulyungi apologises to \u2018Life Water Canada\u2019, clears NGO of corruption claims - The Star, Kenya",
+      "short_title": "MP Mulyungi apologises to \u2018Life Water Canada\u2019, clears NGO of corruption claims - The Star, Ken\u2026",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbG1PNXJXNFFNMnpKSVdSM2lORHctdm0yVEFGb0ZkanV3cm9NWXNCcDhBWXJfbE9pNkF5czQ2UzY5dDNldjdoWkZhdTNOWXRrWlVpVFczSFBsRVNHYjY0MGJ4MFc0Snk4T0d4dDZ0dWNnOERpLTFPYVJSbk00WUNiOWJrYUp3emstUnM5VFNnR3NvVDRLVjdvM1dmbzlkZw?oc=5",
+      "source": "The Star, Kenya",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
       "title": "Woman charged in charity theft settles DV case - WKBN.com",
       "short_title": "Woman charged in charity theft settles DV case - WKBN.com",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRVpRbHdlSXZKTHQzUC1KV2NNaTJ5WllsTzltQ1dSNGdKSE5SSEFWS0U4X2FabDRJaFR6U0FxTlRHSzlRNUVhWDRNaERRRmdRZ25Ic0ZHY0V2dnVKR1JUbDN4LVV6djBTbjFBV2s1aE5CMzRZN0wyOWRKbWdQeXNScC10U29CUXlxUlRiamVFWlF1c1VjYTdQVlJua2bSAaIBQVVfeXFMTVJPQloyZnlhQjUydjlMbTJCV1hJaUF0dWVOYzhadF8wbVNGVzdXNmQ4c05BUWFBaVlKdVo4dXlTaGdmNmxvTmdLQkczZzk5SHJrWWtJeDE2N3hSWEFnaGptc3pfX3Exa2IxV3h1QlJOTmhNeEZNQ0o5NmduLXEzRm5CUno4TFg4Y0w3MmVfSllPU2VTSWlTOVBMOUlOVWRQME53?oc=5",
       "source": "WKBN.com",
+      "published_at": "2026-08-26T07:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "NGO chairman, wife to be charged over graft involving nearly RM13 million - Sinar Daily",
+      "short_title": "NGO chairman, wife to be charged over graft involving nearly RM13 million - Sinar Daily",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkVBbExlOUIyTEtGRmhyT0xoSWtyVkdjTjNJLTZ4ckljY3JkMHBCWVdoVk1KbE1Yc1lkcDFUaUdlLXNWek9HVXBNR3lxTnliT3IwaFh5SHhISGFleXlqMkxMdHg0eWNGUGdIN2dRVlpIeWpkb214UmVVSWdHWWpWOFNtcmc1ZUh4eUNJZDdJSUJyVTF6NHBOaDZvbFduZ2VIZmRSc1ZWY2ROSWN2S1lkSlVVc0IwLXczVEp5TDZUR3o1dExSM05B?oc=5",
+      "source": "Sinar Daily",
       "published_at": "2026-08-26T07:00:00+00:00",
       "sentiment": "negative"
     },
@@ -849,118 +961,6 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVIyZlFKdkZURlA3aDFjMkNjbW10SndiU3k3VkdZbHVYTDZiSDVMQkpJekZNek0zQklMYVhKQ0xTQXRKMjBnRzBWNkJLbVFoRkVpN0hGMEVaNkFlQndkMlV2NHpxVjAtLU1yWVpNWFhnb2VEejY2ZWs1OUp1dVV4Zmc4YVZsb1B6NTMycEROWmQyS081ekFpZk5aZXdYdFphQUZNSVpidHlCVnV5Q0J2RQ?oc=5",
       "source": "Stuff",
       "published_at": "2026-08-19T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Current, former Gyeonggi taekwondo association presidents referred on embezzlement charges - Korea JoongAng Daily",
-      "short_title": "Current, former Gyeonggi taekwondo association presidents referred on embezzlement charges - K\u2026",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcU1hMUFoZmJtZHgwZndZUV9qM0R2QWtTOVpPUTFNcHFBUVhxT2VncW1zQWRaR0N4X0NBZkMwS1Z0WFlYVjhNaFVhTE1FeUhDSGttajlzQVFlaXc3VC0wZk02dlBKVDhfMkVuSVotdnFGdFlhRXlmNlI4ekZCQjVCWm9WSTU1WTBlbW9HVFpiU0dVSmJTS0NIWkc0SXEtSV96V1E5cXlZUTJHb25kWThxLXJrcXVwaE1OUXpYUGZNcGZDNDdSajNNbUxYcXlSN2tTcEIwOWJR?oc=5",
-      "source": "Korea JoongAng Daily",
-      "published_at": "2026-08-19T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Charity and Disaster Fraud | Federal Bureau of Investigation - FBI (.gov)",
-      "short_title": "Charity and Disaster Fraud | Federal Bureau of Investigation - FBI (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObjFLVkQyUV9ha3N3TWdJTnBXVS1EVUllYnpQb0o0NS00UDNrR09zNkhTS0RUNExwQy1FN0RvRm1MY24yaXAtY1BkVVZHS19OSHZvSDBKWkVhODdUMXN0RzY1R1BsWXI4WnFKTG51Nl91aU9KR1Fpd1dORGxJUFdBc1pVM1dJdC01RGRuMkZsRkhTOThP?oc=5",
-      "source": "FBI (.gov)",
-      "published_at": "2026-08-18T14:31:12+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Challenging Heights board approves governance reforms - Graphic Online",
-      "short_title": "Challenging Heights board approves governance reforms - Graphic Online",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2p6MDg3NWVfOFNiREg3UVVvck81RmM0WDh4dzZOS3lvbERFWm1uMTdnd3UtS2VxVUp6Y1BsRW83T2pHS0JINEpGSDBHZElOc1NrVnhLS0tROHVRNWg3QVltUXBJRzJQSnVEV0FPNVVPZm1tcFljb2pPa0NhelFNM21mZ1gteUlfS1RwTGRuanpZSzhyTG0xUHRTWEhWa19KUkQyWC1SVWJQd3NtZGxSNWxDdW4?oc=5",
-      "source": "Graphic Online",
-      "published_at": "2026-08-13T07:00:00+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Florida hedge fund\u2019s ex-CFO pleads guilty in $3M embezzlement case - CFO.com",
-      "short_title": "Florida hedge fund\u2019s ex-CFO pleads guilty in $3M embezzlement case - CFO.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXRWVUpZSDlINm1rUWtjNC12Q2ZKWmtwVnJHX1h3Z084U3A4c2JlM1lUdEhaYWtsR3lKdy1IdkFPZzdaSUlHcGUzeTMtekRpeHFQR19CZDh1ekxBU2ZKTVZLUkIzMXRPN19wZXVqbEs1bUVic2tXVnpsanNtbHJhTktJeEE2bEgxX3pCbjNWNllGRkFJSTVsWGxkOUlKNHFEaUpvQU82aWFfVnR2UzBF?oc=5",
-      "source": "CFO.com",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Ex-hedge fund CFO pleads guilty to $3M embezzlement scheme - CFO Dive",
-      "short_title": "Ex-hedge fund CFO pleads guilty to $3M embezzlement scheme - CFO Dive",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbTJHZk03LXZfSDQ3elp2US1BVkljR0lQd0FlUnRNRnZPM2JTMjdvNmhyRVZTdzhoR2pmU0VVeVBQN1hqNmRWYXkzcUJxZkh5SmliRUNQRmJWcDczeFhHeVZkaWh0bXlVYkZ4d3NIRnE2NWhvWVhSOGtWT3VzNlBsVDhKUnY3YUQyV1NfVzJvX2k3cnVuOWc?oc=5",
-      "source": "CFO Dive",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Former hedge fund CFO admits $3m embezzlement scheme - Hedgeweek",
-      "short_title": "Former hedge fund CFO admits $3m embezzlement scheme - Hedgeweek",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHZTUWc4WURDUENPeUc1ZVFCRmc0VVFHM2ZiUHpXZGNLclRPaWpzajhjVkhBcmtWcUh2T0hScnRJbTNIaklsN2ZXOVI4SmlIVW5DbWQ0XzM2UzJHU2diTjhSREh1azBYd191aGtUcDVwYk90bHliM2hVWVRaeF9wOW5fZlk?oc=5",
-      "source": "Hedgeweek",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Charity treasurer jailed for \u00a3200,000 fraud - Third Sector",
-      "short_title": "Charity treasurer jailed for \u00a3200,000 fraud - Third Sector",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZHJlZEg3ci0yb0dGaGxsZDBEeUh0U3NEZXlILVBYb2trU0lrNEdmWGJ3emZoS2I2Zy0yN0RZWTZYdXdjSXpLQVZWQ29pekh5b3Ayb0ZhYWJTNzEzc1N4Wkh3SUlkR1FrNWpQc0YxLTFvY1dfSkhSUjc4Sm5SZTJ2VEI5NDQxV0wyMlpEbVp3dkhNSGt3bWc?oc=5",
-      "source": "Third Sector",
-      "published_at": "2026-08-11T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Former Hedge Fund CFO Pleads Guilty to $3 Million Embezzlement Scheme - Bloomberg.com",
-      "short_title": "Former Hedge Fund CFO Pleads Guilty to $3 Million Embezzlement Scheme - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOemtrTVNsZHVPLU42Vm1xN0RGamZYdUVMYmVMd3RRU25fSU9OS3daT1VvS0hnMTJOQ05oYU9hakJIdGJsbEttU2MwVmlSX2xkUHNDZG5fZ2JsdkVpRUcxM2hrWXF6OEZQd3BqWjNLX21SMjNKR045Z0JNRGczbFJqWEdfU3UxZGVWYU5BSExCQUVIekNWeWd2YjA4TG1NRjBpby0zek1TeFZEUEZpS0l3?oc=5",
-      "source": "Bloomberg.com",
-      "published_at": "2026-08-11T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Berlin\u2019s prosecutor investigates former dental pension fund officials for embezzlement - Investment & Pensions Europe",
-      "short_title": "Berlin\u2019s prosecutor investigates former dental pension fund officials for embezzlement - Inves\u2026",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaEFScUhEak5DM1ZBTkt6OFJVZFlib3pEQXIzdkJ6WXduNE00SVVXdDNac1pYZDNWbURia3kwWW9sSEdyenhkRnl1cTJUcGlaY2oyVHNNSnA3OE94c2xNSl83ZDBLb2VPa2M5RDRobU03MmY1NDFhVUtrZExjbmVZdEU0aG90ZFgxbVRLYmgzWENWNWxTTGFvWFhxME16d0tsUlVwcWJ0SFlJQ0xsOURuekU2ZWxpdWZhSjdGdjV0Qy1oVl9aNkE?oc=5",
-      "source": "Investment & Pensions Europe",
-      "published_at": "2026-08-11T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Woman who defrauded \u00a3200k from charity jailed for four years - BBC",
-      "short_title": "Woman who defrauded \u00a3200k from charity jailed for four years - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uU3gyQjhlTG9pcTZ6R053dS1PY2c2WGtCSFh0dzhrLVBfTVlPT3F0bmlOenJfakpLcG9lNnhPb2I3U3Z2ZFNXUFUwS2hyNDcySEMzUGJ4bU1RZw?oc=5",
-      "source": "BBC",
-      "published_at": "2026-08-10T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Police reveal how nine-year \u00a3200k charity fraud left volunteers betrayed - Midweek Herald",
-      "short_title": "Police reveal how nine-year \u00a3200k charity fraud left volunteers betrayed - Midweek Herald",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGVUY2xyeHlRQU43cmhzTTFKTGZxTzhLTkNqQTFxQ0lvRjNUZzBsWTRub3kwY3hPSjFEOHFxNkhqR0VHSk9nWlpWSXNrNXhnTTd4azZsUVROQ2IzOVFnbEh3SzZQckhRZlpHOUlPLXNXeUNBTEpReElIRkhwSmJhQXJiN2JkNXA0cHBQeEp5MkdkYTlzdVRZVUpBSDFzQQ?oc=5",
-      "source": "Midweek Herald",
-      "published_at": "2026-08-05T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "St. Louis smart lock firm to adopt governance reforms in shareholder lawsuit settlement - The Business Journals",
-      "short_title": "St. Louis smart lock firm to adopt governance reforms in shareholder lawsuit settlement - The\u2026",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGFpMERVbkVQUGRMVXFYT0YzUXZIM0JFTWg3S0lzem1CeHZtQjVsanpQY1FQWTU4UVFLc2pPZnJ2LVdvMDJ2TmNYaUNJX21hRHhoZmxoVXdNUzVtODBRVUxKSXFkU09ReGJXYVFQYWlKVjlWd3I3NHZ2OW4wczdJRGVrNmNmbXZXLWlUUTFkQVNJRkJINnFGMzhYUmJIT0E?oc=5",
-      "source": "The Business Journals",
-      "published_at": "2026-08-03T07:00:00+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Fraud in the charity sector \u2013 what trustees and directors need to know - Penningtons Manches Cooper",
-      "short_title": "Fraud in the charity sector \u2013 what trustees and directors need to know - Penningtons Manches C\u2026",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLVJYQTFwSWZ1dTYzUk1MRU5HZ1dDTEpiangtMnNnZFM5T2F2X1JEOVVKQ1dvN1lHR0ppLXJMUmRNV0hza2UtVlNWU2pmRUNSbFNwWV9pTFZ3UllRcGVJdTJfLXI0MnRqZXpwOVhzYWM0NGFqdVRleHRwazFWekY1MDFUN0lnb0J2YWlQN3FJNWhWVFBGcHlvLWJfcmo3M2U1S250SGlHdk1SS3NrNXc?oc=5",
-      "source": "Penningtons Manches Cooper",
-      "published_at": "2026-07-31T07:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Charities unable to pay staff after fraud alert - BBC",
-      "short_title": "Charities unable to pay staff after fraud alert - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pd0NJTG1kOVBXZmRZcWZ6M3pTY3poQ0M1YlpRaTBoUkhzSGh4WkVUWEZ3SDl6NG12Y3NyREVZNEVXMkZhdi11bTZYNnppZURZVjBHS0Jra2htQQ?oc=5",
-      "source": "BBC",
-      "published_at": "2026-07-29T07:00:00+00:00",
       "sentiment": "negative"
     }
   ]
